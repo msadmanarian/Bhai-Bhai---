@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #18322b;
+  --color-ink-soft: #25483e;
+  --color-ink-muted: #5d6d67;
+  --color-ink-faint: #85928e;
+  --color-emerald: #167d5a;
+  --color-mint: #e8f4ed;
+  --color-saffron: #f1b84b;
+  --color-saffron-pale: #fff5dc;
+  --color-blue: #2f6690;
+  --color-blue-pale: #eaf2f7;
+  --color-surface: #f6f7f4;
+  --color-surface-raised: #eff1ed;
+  --color-line: #dde3df;
+  --radius-radius-sm: 0.5rem;
+  --radius-radius-md: 0.75rem;
+  --radius-radius-lg: 1rem;
+  --shadow-card: 0 10px 30px rgba(24, 50, 43, 0.06);
+}
+
+:root {
+  --font-bn: "Noto Sans Bengali", "Hind Siliguri", "Vrinda", "SolaimanLipi", Arial, sans-serif;
+  --font-en: Inter, "Segoe UI", Arial, sans-serif;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-en);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang="bn"] body {
+  font-family: var(--font-bn);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #cde8da;
+  color: #18322b;
+}
+
+:focus-visible {
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
